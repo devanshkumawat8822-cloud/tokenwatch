@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokenwatch"
+version = "0.1.0"
+description = "Zero-cost, local-first AI Subscription & Cost Guardian with auto-fallback to local models."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Aman Kumawat" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/devanshkumawat8822-cloud/tokenwatch"
+Repository = "https://github.com/devanshkumawat8822-cloud/tokenwatch"
+Issues = "https://github.com/devanshkumawat8822-cloud/tokenwatch/issues"
+
+[project.scripts]
+tokenwatch = "tokenwatch:main"
+
+[tool.setuptools]
+py-modules = ["tokenwatch"]
