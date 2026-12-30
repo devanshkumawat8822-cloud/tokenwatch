@@ -12,6 +12,8 @@ Track your AI coding spend across projects and models, catch silent token burns 
 - **Deduplicated log scanning** — Avoids double-counting repeated streaming usage lines in Claude Code JSONL logs
 - **USD + INR support** — Built for global and Indian devs
 - **Auto-fallback proxy** — Stop surprise API bills while sleeping or running agents
+- <img width="1212" height="993" alt="2026-12-30 18_16_05-NVIDIA GeForce Overlay2" src="https://github.com/user-attachments/assets/e12df956-2da3-410c-9f9c-3e04d701d3d7" />
+
 
 ## Instant Preview
 
